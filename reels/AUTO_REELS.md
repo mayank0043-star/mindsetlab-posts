@@ -11,8 +11,8 @@ renders and posts one new Reel using these rules.
   and `caption`.
 - `scenes`: one `{"kind": "hook", "kicker": "<Day> · <Theme>", "text": ...}` and then 4 beats
   `{"text": ...}`. Each beat is 25 words or fewer. Exactly one beat has `"accent": true` (the key
-  line). A beat with `"small": true` is only for a source credit.
-- Render: `python3 reels/build_reels.py reels/auto/<date>.json`. This writes the .mp4 and
+  line). A beat with `"small": true` is only for a source credit. In each scene, wrap the 1–3 most important words in `*asterisks*`. They show on a yellow highlight. Example: `"Progress isn't loud.\nIt's just *consistent.*"`. See `reels/auto/2026-12-07.json`.
+- Render with the animated Sunrise style (Mayank chose it on 7 Dec 2026): `python3 reels/build_reels_v2.py reels/auto/<date>.json`. This writes the .mp4 and
   `_cover.jpg` into `reels/` (the script's folder). Check the .mp4 exists and lasts 15–30 s
   (use ffprobe).
 - Caption: first line is a hook. The second line expands on it, then a question to the audience,
